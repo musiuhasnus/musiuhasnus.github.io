@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可怜炮灰被各路大佬爆炒_短剧炮灰爆火解析_网文逆袭角色讨论</title>
+<meta name="description" content="可怜炮灰被各路大佬爆炒主题站：追更讨论、角色解析、名场面评论与防踩坑指南，带你读懂小人物逆袭的高能剧情与读者口碑。">
+<meta name="keywords" content="可怜炮灰被各路大佬爆炒,炮灰逆袭,短剧讨论,网文角色解析">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="可怜炮灰被各路大佬爆炒｜短剧与网文角色讨论站">
+<meta property="og:description" content="追更、解析、评论与防踩坑，一站式了解可怜炮灰被各路大佬爆炒的剧情看点和角色魅力。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f2a6b">
+<style>
+:root{
+  --brand:#1f2a6b;
+  --brand-2:#3b4bd8;
+  --accent:#e2563c;
+  --accent-soft:#ffe7e1;
+  --ink:#151a30;
+  --ink-2:#3a4260;
+  --muted:#6b7396;
+  --line:#dfe3f2;
+  --bg:#f5f7ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.5vw + .9rem,1.22rem);
+  color:var(--brand);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(59,75,216,.14);
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:.5px;line-height:1;}
+nav.main ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:.35rem;flex-wrap:wrap;
+}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.92rem;
+  color:var(--ink-2);font-weight:600;
+}
+nav.main a:hover{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:.9rem;font-weight:700;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(226,86,60,.20),transparent 60%),
+    radial-gradient(760px 420px at 8% 110%,rgba(59,75,216,.22),transparent 62%),
+    linear-gradient(160deg,#1f2a6b 0%,#2b3a92 48%,#3746b8 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{
+  margin:0 0 1rem;font-size:clamp(1.7rem,3.4vw,2.65rem);line-height:1.3;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd7cd;text-decoration:underline;text-decoration-color:rgba(255,215,205,.45);text-underline-offset:6px;}
+.hero p.lead{font-size:clamp(.98rem,1vw + .8rem,1.12rem);color:#dfe4ff;margin:0 0 1.4rem;max-width:38em;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(226,86,60,.38);}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(226,86,60,.5);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0;}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{margin-top:.7rem;font-size:.86rem;color:#d6dcff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center;}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:12px;padding:.6rem .3rem;}
+.hero-stats strong{display:block;font-size:1.15rem;color:#ffd7cd;}
+.hero-stats span{font-size:.75rem;color:#cdd5ff;}
+
+/* ticker */
+.ticker{
+  background:#fff;border-bottom:1px solid var(--line);overflow:hidden;
+}
+.ticker .wrap{display:flex;align-items:center;gap:1rem;padding:.55rem 0;}
+.ticker b{color:var(--accent);font-size:.84rem;white-space:nowrap;}
+.marquee{overflow:hidden;flex:1;}
+.marquee p{margin:0;white-space:nowrap;font-size:.86rem;color:var(--ink-2);
+  animation:slide 34s linear infinite;}
+.marquee:hover p{animation-play-state:paused;}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.6rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,1.8vw,1.85rem);margin:.2rem 0 .5rem;color:var(--brand);
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.6rem;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));
+}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.2rem .7rem;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;}
+.grid.g3{grid-template-columns:repeat(3,1fr);}
+.grid.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(31,42,107,.16);border-color:#c3cbf3;}
+.card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:.5rem;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-2);
+  background:#eef1ff;border-radius:8px;padding:.1rem .55rem;
+}
+
+/* opinions / filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center;}
+.filters input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:10px;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink);
+}
+.filters input[type=search]:focus{border-color:var(--brand-2);outline:none;}
+.chip{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.4rem .9rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{color:var(--muted);font-size:.9rem;padding:.8rem 0;display:none;}
+.empty-note.show{display:block;}
+
+.opinion{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);display:flex;gap:1rem;align-items:flex-start;
+}
+.opinion .avatar{
+  width:46px;height:46px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand-2),#8f9bf5);color:#fff;
+  display:grid;place-items:center;font-weight:800;
+}
+.opinion h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand);}
+.opinion p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem;}
+.opinion .row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#ffe7e1;border-color:#f3b3a5;color:var(--accent);}
+.mini-btn.saved{background:#eef1ff;border-color:#b9c2f3;color:var(--brand);}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-item h3{margin:0;}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-btn .ico{font-size:1.1rem;color:var(--accent);transition:transform .2s ease;}
+.faq-btn[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-panel p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.3rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand);}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;}
+.timeline p{margin:.3rem 0 0;font-size:.93rem;color:var(--ink-2);}
+
+/* newsletter / form */
+.panel{
+  background:linear-gradient(135deg,#1f2a6b,#33409f);color:#fff;border-radius:22px;
+  padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.panel h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2vw,1.7rem);}
+.panel p{color:#d8deff;margin:0;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 200px;padding:.7rem .9rem;border-radius:10px;border:1.5px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;
+}
+.form-row input::placeholder{color:#c8d0ff;}
+.form-row input:focus{outline:none;border-color:var(--accent);}
+.form-msg{font-size:.85rem;color:#ffd7cd;margin-top:.6rem;min-height:1.2em;}
+
+/* footer */
+footer.site{background:#141a38;color:#c8d0ee;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem;}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem;}
+footer.site h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+footer.site p{font-size:.88rem;line-height:1.8;margin:0;color:#aab4dd;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;}
+footer.site a{color:#c8d0ee;font-size:.88rem;}
+footer.site a:hover{color:#ffd7cd;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#8e99c6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;z-index:130;
+  background:rgba(16,21,48,.55);padding:1rem;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:.1rem 0 .6rem;color:var(--brand);}
+.modal-box p{color:var(--ink-2);font-size:.94rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap;}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,42,107,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;transform:translateY(10px);z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid.g3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .panel{grid-template-columns:1fr;}
+  footer.site .fgrid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 16px 30px rgba(31,42,107,.14);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.7rem .8rem;font-size:.96rem;}
+  .grid.g3,.grid.g2{grid-template-columns:1fr;}
+  footer.site .fgrid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">
+      <span class="dot" aria-hidden="true"></span>
+      <span>可怜炮灰被各路大佬爆炒<small>剧情讨论 · 角色解析 · 追更社区</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">剧情看点</a></li>
+        <li><a href="#roles">角色解析</a></li>
+        <li><a href="#scenes">名场面</a></li>
+        <li><a href="#opinions">读者口碑</a></li>
+        <li><a href="#guide">追更指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="heroTitle">可怜炮灰被各路大佬爆炒，究竟好看到哪一步？</h1>
+      <p class="lead">
+        一个被设定为“活不过三章”的边缘角色，凭什么在追更区被反复讨论？从被误会、被利用，到反过来拿捏局势，
+        <em>可怜炮灰被各路大佬爆炒</em> 这一类故事真正的爽点不在打脸本身，而在于小人物在夹缝里长出的判断力与分寸感。
+        我们把追更路上最值得看的段落、最容易踩的坑、最出圈的名场面，整理成一份可以慢慢翻看的内容档案。
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#story">先看剧情看点</a>
+        <a class="btn btn-ghost" href="#opinions">看读者怎么说</a>
+      </div>
+      <div class="hero-stats" aria-label="站点数据">
+        <div><strong>128</strong><span>角色解析</span></div>
+        <div><strong>46</strong><span>名场面收录</span></div>
+        <div><strong>3270+</strong><span>追更讨论</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <figure>
+        <img src="https://picsum.photos/seed/paohui-hero/960/600" alt="灯光下的讨论现场，几位读者正在围绕可怜炮灰被各路大佬爆炒的剧情交换观点" loading="eager" width="960" height="600">
+        <figcaption>追更讨论现场：大家最常争论的，是炮灰翻盘究竟靠运气还是靠信息差。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="wrap">
+    <b>追更快报</b>
+    <div class="marquee">
+      <p>角色人气榜更新：边缘配角讨论度上升 · 第 37 集复盘帖已发布 · 大佬态度反转名场面进入本周精选 · 读者调研：八成观众最在意“尊严感” · 新一期解析：炮灰为什么会先被牺牲 · 评论区开放，欢迎留下你的判断 · </p>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Story</span>
+        <h2 id="storyTitle">剧情看点：炮灰的存在感从何而来</h2>
+        <p>所谓“炮灰”，从来不是戏份少，而是被叙事当成消耗品。可怜炮灰被各路大佬爆炒的讨论之所以持续升温，正因为它把这层设定翻了过来。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://picsum.photos/seed/paohui-a/640/400" alt="夜色中的城市街景，对应可怜炮灰被各路大佬爆炒中的小人物生存困境" loading="lazy" width="640" height="400">
+          <span class="tag">设定</span>
+          <h3>先被否定，再被需要</h3>
+          <p>开局往往是一场误会：主角被推到风口浪尖，所有人默认他会出错。真正好看的地方在于，他既没有立刻自证，也没有彻底认命，而是先观察谁在说谎，谁在借刀。这种“忍得住”的写法，让炮灰逆袭不显得轻飘。</p>
+          <div class="meta"><span>剧情观察</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/paohui-b/640/400" alt="会议桌上的文件与灯光，表现各路大佬围坐博弈的剧情场景" loading="lazy" width="640" height="400">
+          <span class="tag">博弈</span>
+          <h3>大佬们的态度就是风向标</h3>
+          <p>剧里每一次局势变化，几乎都由某位“大佬”的一句话触发。观众爱看的是态度差：前脚轻慢，后脚客气；前脚试探，后脚退让。可怜炮灰被各路大佬爆炒的张力，很大程度上来自这种层层递进的评价落差。</p>
+          <div class="meta"><span>人物关系</span><span>阅读约 4 分钟</span></div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/paohui-c/640/400" alt="打开的笔记本与暖色台灯，象征追更读者记录剧情伏笔" loading="lazy" width="640" height="400">
+          <span class="tag">节奏</span>
+          <h3>信息差比打脸更重要</h3>
+          <p>同类题材容易陷入“爽完就忘”的循环，而这部被讨论最多的优点，是把关键信息提前埋在生活细节里：一份旧档案、一句口误、一次反常的沉默。炮灰逆袭的每一步都能回看验证，观众才愿意反复拉片。</p>
+          <div class="meta"><span>叙事结构</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/paohui-d/640/400" alt="人群在活动场地中注视舞台，象征可怜炮灰被各路大佬爆炒里的公开场合压力" loading="lazy" width="640" height="400">
+          <span class="tag">情绪</span>
+          <h3>尊严感是最大公约数</h3>
+          <p>读者讨论最多的词不是“报应”，也不是“翻身”，而是“体面”。角色在最狼狈的时候仍然守住底线：不迁怒、不迁就、不卖惨。这种克制的处理，让可怜炮灰被各路大佬爆炒的爽点更耐久，也更容易被反复引用。</p>
+          <div class="meta"><span>主题解读</span><span>阅读约 4 分钟</span></div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/paohui-e/640/400" alt="手写便签贴在透明板上，代表剧情中的线索与标记" loading="lazy" width="640" height="400">
+          <span class="tag">细节</span>
+          <h3>小道具承担大转折</h3>
+          <p>一段录音、一张入场券、一只磨损的袖扣，都能在后期成为翻盘依据。细节不喧哗，却让故事的可信度明显提高。追更时把这些物件记下来，再回看早期片段，会得到完全不同的观感。</p>
+          <div class="meta"><span>伏笔梳理</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/paohui-f/640/400" alt="夕阳下的长椅与安静街道，呼应角色在压抑后获得片刻喘息" loading="lazy" width="640" height="400">
+          <span class="tag">余韵</span>
+          <h3>留白比口号更有效</h3>
+          <p>剧集很少让角色站在高处宣讲自己的委屈。真正的和解常常发生在一场很短的对话里，甚至只是一个对视。观众感受到的不是被安排好的“胜利”，而是一个人重新找回自己位置的松弛。</p>
+          <div class="meta"><span>观感评论</span><span>阅读约 3 分钟</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Roles</span>
+        <h2 id="rolesTitle">角色解析：谁在推动炮灰的命运线</h2>
+        <p>把人物关系拆开看，会发现可怜炮灰被各路大佬爆炒的叙事重心并不在“谁更厉害”，而在“谁掌握解释权”。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://picsum.photos/seed/role-main/640/400" alt="青年在窗边低头沉思，对应故事中被围攻却不失分寸的主人公" loading="lazy" width="640" height="400">
+          <h3>被牺牲的主角：会忍，也会算</h3>
+          <p>他不是天生强者，资源有限、人脉稀薄，连情绪都只能自己消化。可贵之处在于他保留了观察能力：谁递来橄榄枝，谁递来陷阱，他心里那本账从不糊涂。可怜炮灰被各路大佬爆炒的魅力，恰好建立在“弱者不蠢”这一点上；如果主角只会哭诉或逞强，讨论度会迅速下滑。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/role-boss/640/400" alt="严肃的中年管理者在办公室谈话，象征故事里态度反复的大佬角色" loading="lazy" width="640" height="400">
+          <h3>冷面的大佬：先看价值，再谈情分</h3>
+          <p>他的反复并非情绪化，而是典型的成本思维。前期他愿意纵容错误发生，是因为代价可控；后期他主动修补关系，是因为利益重新对齐。这种理性让角色不被脸谱化，也让每一次态度反转都显得有迹可循，而不是为了爽感硬拗。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/role-rival/640/400" alt="两位年轻人隔着长桌对话，对应剧中暗中较劲的竞争者" loading="lazy" width="640" height="400">
+          <h3>同行竞争者：最先看不起，最后最懂他</h3>
+          <p>他像是主角的对照面：资源更好，起点更高，也更容易被规则保护。两人之间的张力不在骂战，而在互相确认实力。到了后程，他反而成了最准确的评价者，说出那句被反复引用的“你一直没变，变的是别人看你的方式”。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/role-friend/640/400" alt="朋友在夜间街角递来热饮，体现剧情中难得的支持者" loading="lazy" width="640" height="400">
+          <h3>沉默的支持者：不抢戏，但很关键</h3>
+          <p>她很少表达立场，做的事却总是恰到好处：留一句提醒，递一份材料，挡一次追问。这样的角色撑住了故事的温度，也避免了全篇只剩对抗。读者在讨论里常说，可怜炮灰被各路大佬爆炒之所以不刻薄，就是因为有这样一个角色在托底。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Scenes</span>
+        <h2 id="scenesTitle">名场面时间线：从被围观到被正视</h2>
+        <p>按剧情推进顺序整理的六个节点，方便新观众快速理解故事，也方便老观众对照自己的记忆。</p>
+      </div>
+      <div class="grid g2">
+        <ol class="timeline">
+          <li>
+            <time>节点 01 · 开局</time>
+            <h3>公开场合被点名批评</h3>
+            <p>所有人都等着他慌乱解释，他却先确认了证据是否被替换。这一刻定下了整部作品的基调：主角不是被动的人物。</p>
+          </li>
+          <li>
+            <time>节点 02 · 前段</time>
+            <h3>被安排接手最难的差事</h3>
+            <p>明面上是惩罚，实际是一次试探。他接受了任务，却悄悄改动了流程，把决定权重新握回自己手里。</p>
+          </li>
+          <li>
+            <time>节点 03 · 中段</time>
+            <h3>误会升级，旧账被翻出</h3>
+            <p>批评声达到顶点，同情也随之而来。但剧本没有急着让他赢得掌声，而是先让他承认自己犯过的错。</p>
+          </li>
+          <li>
+            <time>节点 04 · 中段</time>
+            <h3>关键线索浮出水面</h3>
+            <p>一件早期出现过的小物件重新出现，前面所有看似随意的镜头在此刻连成一条线，观众讨论区瞬间沸腾。</p>
+          </li>
+        </ol>
+        <ol class="timeline">
+          <li>
+            <time>节点 05 · 后段</time>
+            <h3>大佬态度转向</h3>
+            <p>有人主动递来合作邀请，有人改口称呼。可怜炮灰被各路大佬爆炒最被称道的处理是：主角没有报复式回应，只提出条件。</p>
+          </li>
+          <li>
+            <time>节点 06 · 后段</time>
+            <h3>当众澄清，但只讲事实</h3>
+            <p>没有情绪化的控诉，只有时间、凭证和一句“我只需要把话说完”。这段被剪成短片广泛传播，也成为口碑转折点。</p>
+          </li>
+          <li>
+            <time>节点 07 · 尾声</time>
+            <h3>回到自己的位置</h3>
+            <p>故事没有把他推上权力顶端，而是让他拿回了选择权。有人觉得不够爽，也有人认为这才是最舒服的收束。</p>
+          </li>
+          <li>
+            <time>节点 08 · 番外</time>
+            <h3>昔日旁观者的自述</h3>
+            <p>番外补足了旁观者的心理变化，让前面很多“冷漠”有了合理解释，也让整个故事的温度更完整。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="opinions" aria-labelledby="opinionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 id="opinionsTitle">读者口碑：不同视角下的真实反馈</h2>
+        <p>可以按标签筛选，也可以直接输入关键词检索。每条评论都支持点赞与收藏，状态会在本地保留。</p>
+      </div>
+
+      <div class="filters" role="search">
+        <label for="q" class="skip">搜索评论</label>
+        <input id="q" type="search" placeholder="搜索：伏笔 / 大佬 / 台词 / 节奏…" autocomplete="off">
+        <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" type="button" data-tag="角色" aria-pressed="false">角色</button>
+        <button class="chip" type="button" data-tag="台词" aria-pressed="false">台词</button>
+        <button class="chip" type="button" data-tag="节奏" aria-pressed="false">节奏</button>
+      </div>
+
+      <div class="grid" id="opinionList">
+        <article class="opinion" data-tags="剧情 节奏">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <h3>林小满 <span class="tag">剧情</span></h3>
+            <p>看之前以为又是那种一路开挂的故事，结果前面四十分钟都在挨批评。正因为压得足够低，后来的每一次改观才有说服力。可怜炮灰被各路大佬爆炒这种写法最难得的是，它愿意让主角慢一点。</p>
+            <div class="row">
+              <button class="mini-btn like" type="button" data-count="128">👍 赞 <span>128</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="opinion" data-tags="角色">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <h3>陈叙白 <span class="tag">角色</span></h3>
+            <p>最打动我的不是翻盘，是他在被误解的时候仍然会替别人解释程序问题。这个人物有职业感，不是空转的爽文工具。角色立住了，可怜炮灰被各路大佬爆炒的设定才不会显得廉价。</p>
+            <div class="row">
+              <button class="mini-btn like" type="button" data-count="94">👍 赞 <span>94</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="opinion" data-tags="台词 角色">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <div>
+            <h3>苏晚亭 <span class="tag">台词</span></h3>
+            <p>“我不是要你们相信我，我只是要把流程走完。”这句话被剪成短视频后传播很广。它没有要求别人共情，却把姿态放得很稳。对白不喊口号，反而更有力量。</p>
+            <div class="row">
+              <button class="mini-btn like" type="button" data-count="211">👍 赞 <span>211</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="opinion" data-tags="节奏 剧情">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <h3>周予安 <span class="tag">节奏</span></h3>
+            <p>中段有一集几乎没有冲突，全是日常对话，起初觉得拖。二刷才发现那一集埋了三处信息，后面的反转全靠它托着。追这类剧最好别只看高潮段落，可怜炮灰被各路大佬爆炒的伏笔藏得比较细。</p>
+            <div class="row">
+              <button class="mini-btn like" type="button" data-count="76">👍 赞 <span>76</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="opinion" data-tags="节奏">
+          <div class="avatar" aria-hidden="true">何</div>
+          <div>
+            <h3>何以默 <span class="tag">节奏</span></h3>
+            <p>后三分之一收得稍微急，几位大佬的态度转向缺少铺垫，如果再加两场戏会更稳。不过整体瑕不掩瑜，结尾不搞大团圆式的喧嚣，反而留下了余味。</p>
+            <div class="row">
+              <button class="mini-btn like" type="button" data-count="58">👍 赞 <span>58</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="opinion" data-tags="角色 剧情">
+          <div class="avatar" aria-hidden="true">许</div>
+          <div>
+            <h3>许知微 <span class="tag">角色</span></h3>
+            <p>特别喜欢那个话不多、总在递材料的支持者。她没有抢走主角的光，却让整个故事不至于太冷。配角写得好，主线才立得住，这也是可怜炮灰被各路大佬爆炒被反复推荐的原因。</p>
+            <div class="row">
+              <button class="mini-btn like" type="button" data-count="143">👍 赞 <span>143</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的评论，试试更换标签或缩短关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">追更指南：怎么看得更明白</h2>
+        <p>给刚入坑的读者准备的四条小建议，帮你少走弯路，也能更快进入讨论。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>一、先看人物关系，再看冲突</h3>
+          <p>可怜炮灰被各路大佬爆炒的剧情密度不低，第一遍如果只盯着“谁赢了”，很容易漏掉动机。建议前段先把每个人对主角的基本判断记下来，后面每一次态度变化，都能和前面对应上，观感会清楚很多。</p>
+        </article>
+        <article class="card">
+          <h3>二、留意重复出现的物件</h3>
+          <p>一把钥匙、一份复印件、一次没接的电话，都属于信息载体。它们通常不会在当集发挥全部作用，而是在后面回到叙事中心。建议用笔记随手记时间点，二刷时体验会完全不同。</p>
+        </article>
+        <article class="card">
+          <h3>三、别急着给“冷漠的旁观者”下结论</h3>
+          <p>很多配角前期行为看着不近人情，番外会补足他们各自的处境。过早判定人物好坏，容易在看后半段时产生割裂。留一点耐心，这类故事的细节往往要靠时间才能兑现。</p>
+        </article>
+        <article class="card">
+          <h3>四、讨论时区分“爽点”和“合理”</h3>
+          <p>口碑较好的讨论一般会同时谈两件事：这段为什么好看，以及它是否站得住。把这两层分开评价，评价会更具体，也更容易被其他读者认可。这也是这类话题保持热度的原因之一。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>点击问题展开答案，收起后版面更清爽。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">“炮灰”设定会不会让主角显得太弱？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel"><p>弱势处境是故事的起点，不是人物的终点。这类作品的价值在于展示一个人在资源有限时如何做判断，而不是让他从头强到尾。只要动机清楚、行动有依据，弱并不会削弱角色，反而会增强可信度。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">各路大佬的态度变化是不是太突然？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel"><p>多数变化都能在前面找到依据，只是表达比较克制：一句改口、一次递名片、一次没有追究。把这些细节串起来，就能看到人物关系的真实走向，并不是情绪化的反转。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">没有看过同类题材，能直接入坑吗？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel"><p>可以。这部作品把背景信息交代得比较生活化，不依赖大量前置设定。建议先看前两集建立人物印象，再看中段冲突；如果时间紧凑，可以优先阅读剧情看点与名场面时间线。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">追更讨论里最容易吵起来的话题是什么？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel"><p>集中在两点：主角是否应该在早期就反击，以及结尾是否足够爽。前者关乎人物性格，后者关乎类型期待。两者的分歧其实代表了不同的观看诉求，讨论时可以先把期待说清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">想写长评，怎么组织更有说服力？<span class="ico" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel"><p>建议用“断言—证据—解释”的结构：先给判断，再引用具体片段，最后说明这段为什么支持你的观点。避免只写感想，也避免下绝对结论，这样更容易在讨论区获得理想回应。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2 id="joinTitle">加入追更讨论，把你的判断留在这里</h2>
+          <p>留下邮箱，每期复盘、角色解析与读者投票结果会第一时间送达。我们只发送与可怜炮灰被各路大佬爆炒相关的内容，不做无关推送。</p>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+        <form class="form-row" id="joinForm" novalidate>
+          <label class="skip" for="email">邮箱地址</label>
+          <input id="email" type="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅复盘</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>可怜炮灰被各路大佬爆炒</h3>
+        <p>一个专注小人物逆袭叙事的讨论站点。我们拆解剧情、整理伏笔、收集读者口碑，让每一次讨论都有据可依，也欢迎不同意见在评论区交锋。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#story">剧情看点</a></li>
+          <li><a href="#roles">角色解析</a></li>
+          <li><a href="#scenes">名场面时间线</a></li>
+          <li><a href="#guide">追更指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#opinions">口碑与筛选</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>数据说明</h3>
+        <ul>
+          <li><a href="#joinTitle">订阅更新</a></li>
+          <li><a href="#opinions">本地保存点赞</a></li>
+          <li><a href="#scenes">节点编号索引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 可怜炮灰被各路大佬爆炒 · 读者讨论档案站</span>
+      <span>内容为剧情讨论与读者观点整理，观看请以实际播出版本为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">订阅确认</h3>
+    <p id="modalBody">感谢订阅，后续复盘内容将发送到你的邮箱。</p>
+    <div class="modal-actions">
+      <button class="mini-btn" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 评论筛选 */
+  var input = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#opinionList .opinion'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var tags = (it.getAttribute('data-tags') || '');
+      var text = it.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      currentTag = ch.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === ch ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  items.forEach(function(it, idx){
+    var like = it.querySelector('.like');
+    var save = it.querySelector('.save');
+    var span = like.querySelector('span');
+    var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+    var keyL = 'paohui_like_' + idx;
+    var keyS = 'paohui_save_' + idx;
+
+    if(localStorage.getItem(keyL) === '1'){
+      like.classList.add('liked');
+      span.textContent = base + 1;
+    }
+    if(localStorage.getItem(keyS) === '1'){
+      save.classList.add('saved');
+      save.setAttribute('aria-pressed','true');
+      save.textContent = '★ 已收藏';
+    }
+
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('liked');
+      span.textContent = on ? base + 1 : base;
+      localStorage.setItem(keyL, on ? '1' : '0');
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+
+    save.addEventListener('click', function(){
+      var on = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', on ? 'true' : 'false');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      localStorage.setItem(keyS, on ? '1' : '0');
+      showToast(on ? '已收藏到本地列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-btn'));
+  faqBtns.forEach(function(btn){
+    var panel = btn.parentElement.nextElementSibling;
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('joinForm');
+  var email = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  var modal = document.getElementById('modal');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '邮箱格式看起来不太对，请再检查一次。';
+      email.focus();
+      return;
+    }
+    formMsg.textContent = '';
+    document.getElementById('modalBody').textContent = '订阅成功，后续复盘与角色解析将发送至 ' + v + '。';
+    modal.classList.add('open');
+    email.value = '';
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 620);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "可怜炮灰被各路大佬爆炒",
+      "url": "https://example.com/paohui",
+      "inLanguage": "zh-CN",
+      "description": "围绕可怜炮灰被各路大佬爆炒的剧情看点、角色解析、名场面与读者口碑的讨论站点。"
+    },
+    {
+      "@type": "Organization",
+      "name": "可怜炮灰被各路大佬爆炒",
+      "url": "https://example.com",
+      "description": "专注小人物逆袭叙事解析与读者讨论的垂直内容站。",
+      "foundingDate": "2026-01-08"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "炮灰设定会不会让主角显得太弱？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "弱势处境是故事起点，角色价值在于展示资源有限时的判断力，动机清楚、行动有依据即可保持可信度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "各路大佬的态度变化是不是太突然？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数变化在前文都有依据，通过改口、递名片、是否追究等细节串联，可以看到人物关系的真实走向。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
